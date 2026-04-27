@@ -1,3 +1,5 @@
+# boot.py by seraph.moe
+
 import time
 import sys
 import random
@@ -25,7 +27,7 @@ def bootup_sequence():
     time.sleep(0.5)
     slow_print("╔" + "═" * 58 + "╗")
     slow_print("║" + " " * 58 + "║")
-    slow_print("║" + "SERAPH-OS BIOS SETUP UTILITY - Version 6.7.0".center(58) + "║")
+    slow_print("║" + f"{config.BIOS_NAME}".center(58) + "║")
     slow_print("║" + " " * 58 + "║")
     slow_print("╚" + "═" * 58 + "╝")
     
@@ -36,18 +38,7 @@ def bootup_sequence():
     slow_print("POST (Power-On Self Test) Starting...", delay=0.02)
     time.sleep(0.5)
     
-    tests = [
-        ("Cuteness Test", 3),
-        ("Silliness Test", 2),
-        ("Breedability Test", 1.5),
-        ("Intelligence Test", 0.8),
-        ("Hard Disk Drive Test", 1.2),
-        ("BPD Spiral Test", 3),
-        ("AGP Hon Test", 0.6),
-        ("Lesbian Dyke Test", 0.6),
-    ]
-    
-    for test_name, duration in tests:
+    for test_name, duration in config.TESTS:
         progress_bar(f"  {test_name}: ", duration=duration, steps=16)
     
     print()
@@ -101,6 +92,7 @@ def bootup_sequence():
     time.sleep(0.5)
     slow_print("Entering shell...", delay=0.03)
     print()
+    input("Press ANY key to continue...")
 
 if __name__ == "__main__":
     bootup_sequence()

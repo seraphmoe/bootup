@@ -17,3 +17,22 @@ COLOR_BANNER = COLOR_YELLOW
 
 # THIS RESETS THE TERMINAL COLOR - LEAVE IT <3
 COLOR_RESET = "\033[0m"
+
+# ============================================
+# ||         CHANGE THE BIOS NAME           ||
+# ============================================
+BIOS_NAME = "SERAPH-OS BIOS SETUP UTILITY - Version 6.7.0"
+
+# =============================================
+# ||   CHANGE THE TEST NAMES & DELAY TIMES   ||
+# =============================================
+TESTS = [
+    ("Cuteness Test", 3),
+    ("Silliness Test", 2),
+    ("Breedability Test", 1.5),
+    ("Intelligence Test", 0.8),
+    ("Hard Disk Drive Test", 1.2),
+    ("BPD Spiral Test", 3),
+    ("AGP Hon Test", 0.6),
+    ("Lesbian Dyke Test", 0.6),
+]
